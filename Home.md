@@ -15,6 +15,7 @@ This wiki is the home for everything that isn't source code: how to get started,
 New to Community Platform? Start here.
 
 - **[[Installation]]** — *coming soon.* How to get Community Platform running on your machine.
+- **[[Set up your Mac for agentic coding|Setting-up-your-computer-for-agentic-coding]]** — install and verify an AI coding agent before working in the repository.
 - **[[Quickstart]]** — *coming soon.* A five-minute walkthrough of the basics.
 - **[[FAQ]]** — *coming soon.* Answers to the questions we hear most often.
 

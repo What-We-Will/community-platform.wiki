@@ -6,6 +6,7 @@
 
 **Getting started**
 - [[Installation]]
+- [[Set up your Mac for agentic coding|Setting-up-your-computer-for-agentic-coding]]
 - [[Quickstart]]
 - [[FAQ]]
 
